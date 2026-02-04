@@ -1,0 +1,12 @@
+[
+    {
+        "nombre": "Jose",
+        "edad": 22,
+        "nota_final": 9.0
+    },
+    {
+        "nombre": "Jose",
+        "edad": 22,
+        "nota_final": 10.0
+    }
+]
