@@ -72,5 +72,4 @@ while True:
             print("Cambios guardados correctamente")
             break
     else:
-        print("Opcion invalida")
-
+        print("Opcion invalidaaa")
